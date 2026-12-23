@@ -1,216 +1,398 @@
 
-<!-- ===================================================== -->
-<!--                  MEET KORAT PORTFOLIO                 -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--                 MEET KORAT PORTFOLIO                   -->
+<!-- ====================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Meet%20Korat&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20Python%20%7C%20Data%20Science&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=AI%2FML+Developer+%F0%9F%A4%96;Python+Programmer+%F0%9F%90%8D;Machine+Learning+Enthusiast+%F0%9F%A7%A0;Data+Analytics+%26+Visualization+%F0%9F%93%8A;Building+Intelligent+AI+Solutions+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B18,50:102A43,100:00D9FF&height=230&section=header&text=MEET%20KORAT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20DATA%20SCIENCE%20%7C%20PYTHON&descAlignY=60&descSize=17&animation=fadeIn" width="100%"/>
 
 <br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Meet+Korat+%F0%9F%91%8B;AI+%26+Machine+Learning+Enthusiast;Python+Developer+%7C+Data+Analyst;Deep+Learning+%26+Generative+AI;Building+Intelligent+Solutions+%F0%9F%9A%80" alt="Typing Animation"/>
+
+<br/><br/>
+
+<a href="https://github.com/koratmeet959-ctrl">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <a href="https://www.linkedin.com/in/meet-korat-a74980364/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Portfolio-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=koratmeet959-ctrl&label=PROFILE+VIEWS&color=00D9FF&style=for-the-badge" alt="Profile Views"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-00D9FF?style=flat-square"/>
+<img src="https://img.shields.io/badge/Passion-Machine%20Learning-8A2BE2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Language-Python-yellow?style=flat-square"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 👨‍💻 ABOUT ME
 
-Hello! I'm **Meet Korat**, an AI/ML enthusiast passionate about building intelligent solutions through Python, Machine Learning, Deep Learning, and Data Science.
+Hello! I'm **Meet Korat**, passionate about Artificial Intelligence, Machine Learning, Python Programming, and Data Science.
 
-I enjoy transforming complex problems into practical, data-driven applications and exploring how modern AI technologies can solve real-world challenges.
+I enjoy exploring intelligent technologies, analyzing data, developing machine learning models, and building practical AI-powered applications.
 
-- 🤖 Passionate about Artificial Intelligence & Machine Learning.
-- 🐍 Strong foundation in Python Programming.
-- 📊 Interested in Data Analysis and Data Visualization.
-- 🧠 Exploring Deep Learning, NLP and Large Language Models.
-- 🚀 Building practical AI-powered applications.
-- ☁️ Learning Cloud Computing and MLOps.
-- 💡 Focused on continuous learning and innovation.
+My interests include:
 
-**My goal:** To build intelligent, scalable, and impactful AI solutions.
+- 🤖 Artificial Intelligence & Machine Learning
+- 🐍 Python Programming & Data Analysis
+- 📊 Statistical Analysis & Data Visualization
+- 🧠 Deep Learning & Neural Networks
+- 👁️ Computer Vision & Natural Language Processing
+- 💬 Large Language Models & Generative AI
+- ⚡ Agentic AI & Multi-Agent Systems
+- ☁️ Cloud Computing & MLOps
+
+**My Vision:** Transforming ideas into intelligent solutions using data, algorithms, and modern AI technologies.
 
 ---
 
-## 🛠️ Technical Skills & Technologies
+## 🛠️ TECHNICAL SKILLS
 
-### 🐍 Programming & Data Analysis
+### 🐍 Programming Languages
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,numpy,pandas" />
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+### 📊 Data Analysis & Visualization
 
-### 🗄️ Database Management
+<p align="left">
+<img src="https://skillicons.dev/icons?i=numpy,pandas" />
+</p>
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+
+### 🗄️ Database Management Systems
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=mysql,postgresql,mongodb" />
 </p>
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![DBMS](https://img.shields.io/badge/DBMS-Database-blue?style=flat-square)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![DBMS](https://img.shields.io/badge/Database_Management-003B57?style=for-the-badge)
 
-### 🤖 Machine Learning & Deep Learning
+### 🤖 Machine Learning
+
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=for-the-badge)
+![KNN](https://img.shields.io/badge/KNN-0078D4?style=for-the-badge)
+![Random Forest](https://img.shields.io/badge/Random_Forest-228B22?style=for-the-badge)
+![PCA](https://img.shields.io/badge/PCA-6A5ACD?style=for-the-badge)
+
+### 🧠 Deep Learning
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
 </p>
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-8A2BE2?style=flat-square)
-![CNN](https://img.shields.io/badge/CNN-00599C?style=flat-square)
-![NLP](https://img.shields.io/badge/NLP-00A67D?style=flat-square)
-![XGBoost](https://img.shields.io/badge/XGBoost-EC6B23?style=flat-square)
+![ANN](https://img.shields.io/badge/ANN-Neural_Networks-8A2BE2?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-Computer_Vision-00599C?style=for-the-badge)
+![RNN](https://img.shields.io/badge/RNN-Sequence_Models-00A67D?style=for-the-badge)
+![LSTM](https://img.shields.io/badge/LSTM-Deep_Learning-FF6F00?style=for-the-badge)
 
-### 🧠 Generative AI & LLM Technologies
+### 👁️ Computer Vision & NLP
 
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square)
-![Fine Tuning](https://img.shields.io/badge/LLM_Fine--Tuning-7B2CBF?style=flat-square)
-![LoRA](https://img.shields.io/badge/LoRA-6A5ACD?style=flat-square)
-![Agentic AI](https://img.shields.io/badge/Agentic_AI-00BFA6?style=flat-square)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-00A67D?style=for-the-badge)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![NLP](https://img.shields.io/badge/NLP-FFB000?style=for-the-badge)
+![TF-IDF](https://img.shields.io/badge/TF--IDF-0078D4?style=for-the-badge)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge)
 
-### ☁️ Cloud, DevOps & MLOps
+### 🚀 Generative AI & LLMs
+
+![LLM](https://img.shields.io/badge/Large_Language_Models-412991?style=for-the-badge)
+![GPT](https://img.shields.io/badge/GPT_Architecture-10A37F?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-6A5ACD?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-8A2BE2?style=for-the-badge)
+![PEFT](https://img.shields.io/badge/PEFT-FF6F00?style=for-the-badge)
+
+### ⚡ Agentic AI
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-00BFA6?style=for-the-badge)
+![ReAct](https://img.shields.io/badge/ReAct_Framework-6C63FF?style=for-the-badge)
+![Multi Agent](https://img.shields.io/badge/Multi--Agent_Systems-00599C?style=for-the-badge)
+
+### ☁️ Cloud & MLOps
 
 <p align="left">
 <img src="https://skillicons.dev/icons?i=aws,docker,git,github,linux" />
 </p>
 
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square)
-![DVC](https://img.shields.io/badge/DVC-945DD6?style=flat-square)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=flat-square)
-![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge)
+![DVC](https://img.shields.io/badge/DVC-945DD6?style=for-the-badge)
+![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge)
+![Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge)
 
 ---
 
-## 📚 Knowledge & Learning Areas
+## 📚 TECHNICAL KNOWLEDGE
 
-| Domain | Topics |
-|---|---|
-| Python | Core Python, OOP, File Handling, Exception Handling |
-| Data Analysis | NumPy, Pandas, Matplotlib, Seaborn |
-| DBMS | SQL, Joins, Normalization, Transactions, NoSQL |
-| Mathematics | Linear Algebra, Probability, Statistics |
-| Machine Learning | Regression, Classification, Clustering, PCA |
-| Deep Learning | ANN, CNN, RNN, LSTM, GRU |
-| Computer Vision | Image Processing, Feature Extraction |
-| NLP | Tokenization, TF-IDF, Word Embeddings |
-| LLMs | Transformers, GPT, Self-Attention |
-| Fine-Tuning | Instruction Tuning, PEFT, LoRA, QLoRA |
-| Agentic AI | AI Agents, ReAct, Tool Calling, Multi-Agent Systems |
-| Cloud | AWS, Docker, Virtual Machines |
-| MLOps | MLflow, DVC, Git, Model Versioning |
+<details>
+<summary><b>🐍 Python Programming for AI</b></summary>
+
+- Python Syntax and Core Concepts
+- Lists, Tuples, Sets and Dictionaries
+- Control Flow and Functions
+- Object-Oriented Programming
+- File Handling and Exception Handling
+- NumPy for Numerical Computing
+- Pandas for Data Analysis
+- Matplotlib and Seaborn
+- Introduction to Scikit-Learn
+
+</details>
+
+<details>
+<summary><b>🗄️ Database Management Systems</b></summary>
+
+- DBMS Architecture (1-tier, 2-tier, 3-tier)
+- ER Modeling and Relational Model
+- Primary, Foreign and Candidate Keys
+- SQL CRUD Operations
+- Joins, Subqueries and Aggregations
+- Normalization (1NF, 2NF, 3NF, BCNF)
+- Transactions and ACID Properties
+- Indexing and Query Optimization
+- Introduction to NoSQL
+
+</details>
+
+<details>
+<summary><b>📐 Mathematics & Statistics</b></summary>
+
+- Linear Algebra
+- Vectors and Matrices
+- Matrix Operations and Dot Products
+- Probability Fundamentals
+- Random Variables and Distributions
+- Mean, Variance and Standard Deviation
+- Correlation and Covariance
+- Bayes Theorem
+- Statistical Intuition for ML
+
+</details>
+
+<details>
+<summary><b>🤖 Machine Learning</b></summary>
+
+- Supervised, Unsupervised and Reinforcement Learning
+- Bias-Variance Tradeoff
+- Overfitting and Underfitting
+- Regression and Classification
+- K-Nearest Neighbors and Naive Bayes
+- Decision Trees and Random Forest
+- Gradient Boosting and XGBoost
+- K-Means and Hierarchical Clustering
+- Principal Component Analysis
+- Model Evaluation Metrics
+
+</details>
+
+<details>
+<summary><b>🧠 Deep Learning</b></summary>
+
+- Artificial Neural Networks
+- Activation and Loss Functions
+- Gradient Descent and Backpropagation
+- SGD and Adam Optimization
+- Regularization
+- Convolutional Neural Networks
+- LeNet, VGG and ResNet
+- Recurrent Neural Networks
+- LSTM and GRU
+
+</details>
+
+<details>
+<summary><b>👁️ Computer Vision & NLP</b></summary>
+
+- Image Representation and Preprocessing
+- Feature Extraction
+- CNN-Based Vision Pipelines
+- Text Preprocessing and Tokenization
+- Bag of Words and TF-IDF
+- Word Embeddings
+- Introduction to Transformers
+
+</details>
+
+<details>
+<summary><b>💬 LLMs From Scratch</b></summary>
+
+- Evolution of Language Models
+- Transformer Architecture
+- Self-Attention
+- Positional Encoding
+- Decoder-Only Models
+- GPT Architecture
+- BPE Tokenization
+- LLM Training Pipeline
+
+</details>
+
+<details>
+<summary><b>⚙️ Fine-Tuning LLMs</b></summary>
+
+- Pre-Training vs Fine-Tuning
+- Instruction Tuning
+- Parameter-Efficient Fine-Tuning
+- LoRA and QLoRA
+- Dataset Preparation
+- Model Evaluation and Inference
+
+</details>
+
+<details>
+<summary><b>⚡ Agentic AI</b></summary>
+
+- Introduction to Agentic AI
+- Tool-Using AI Agents
+- Planning and Reasoning
+- Memory-Enabled Agents
+- ReAct Framework
+- Multi-Agent Systems
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud Computing & MLOps</b></summary>
+
+- IaaS, PaaS and SaaS
+- AWS EC2, S3 and IAM
+- Virtual Machines and Containers
+- Docker Fundamentals
+- Big Data Concepts
+- Hadoop and Spark
+- End-to-End ML Lifecycle
+- Experiment Tracking
+- Model Versioning
+- MLflow, DVC and Git
+
+</details>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 FEATURED PROJECTS
 
-### 1. TarkAI CRM
+### 01. TarkAI CRM
 
-**EdTech Customer Relationship Management System**
+**EdTech Customer Relationship Management Platform**
 
-- Student and lead management.
-- Course and admission management.
-- Fees and payment tracking.
-- Follow-up management.
-- Dashboard and visitor analytics.
+A CRM application designed to manage educational institution operations.
 
-**Technologies:** Python, FastAPI, React, TypeScript, PostgreSQL.
+**Key Features:**
+- Student Management
+- Lead Management
+- Course Management
+- Admission Management
+- Fees and Payment Tracking
+- Follow-up Management
+- Dashboard and Analytics
+- Visitor Insights
 
-### 2. Company Intelligence Agent
+**Tech Stack:** Python | FastAPI | React | TypeScript | PostgreSQL
 
-**Automated Company Discovery & Intelligence Platform**
+### 02. Company Intelligence Agent
 
-- Company discovery and data collection.
-- Website crawling.
-- Contact discovery.
-- Lead scoring and analytics.
-- Data export in multiple formats.
+**Automated Company Discovery Platform**
 
-**Technologies:** Python, React, TypeScript, SQLite, Web Scraping.
+A platform focused on company discovery, data collection and business intelligence.
 
-### 3. AI Student Success Assistant
+**Key Features:**
+- Automated Company Discovery
+- Website Crawling
+- Contact Discovery
+- Lead Scoring
+- Company Analytics
+- CSV, Excel, JSON and PDF Exports
+
+**Tech Stack:** Python | React | TypeScript | SQLite
+
+### 03. AI Student Success Assistant
 
 **AI-Powered Student Assistance System**
 
-- AI-based student interaction.
-- Course material retrieval.
-- Knowledge-based question answering.
-- Conversational AI workflow.
+An intelligent assistant designed to answer student questions using course-related knowledge.
 
-**Technologies:** Python, LangGraph, Ollama, ChromaDB, Streamlit.
+**Key Features:**
+- Conversational AI
+- Knowledge-Based Question Answering
+- Course Material Retrieval
+- Vector Database Integration
+- AI Workflow Orchestration
+
+**Tech Stack:** Python | LangGraph | Ollama | ChromaDB | Streamlit
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=koratmeet959-ctrl&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=koratmeet959-ctrl&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" width="70%"/>
+<img src="https://streak-stats.demolab.com/?user=koratmeet959-ctrl&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🐍 Contribution Activity
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
+<img src="https://raw.githubusercontent.com/koratmeet959-ctrl/koratmeet959-ctrl/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" width="100%"/>
 
 </div>
 
 ---
 
-## 🎯 Current Focus
+## 🎯 CURRENT FOCUS
 
-- Building practical Machine Learning projects.
-- Exploring LLM architecture and fine-tuning.
+- Exploring advanced Machine Learning algorithms.
+- Understanding LLM architecture and fine-tuning.
 - Developing Agentic AI applications.
-- Understanding production-ready AI systems.
-- Improving problem-solving and analytical skills.
+- Building practical AI-powered projects.
+- Learning scalable cloud-based AI deployment.
+- Exploring production-ready MLOps workflows.
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 CONNECT WITH ME
 
 <div align="center">
 
-I'm always interested in connecting with developers, AI enthusiasts, and technology professionals.
-
-<a href="https://www.linkedin.com/in/meet-korat-a74980364/">
-<img src="https://img.shields.io/badge/LinkedIn-Meet%20Korat-0A66C2?style=for-the-badge&logo=linkedin"/>
+<a href="https://github.com/koratmeet959-ctrl">
+<img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+<a href="https://www.linkedin.com/in/meet-korat-a74980364/">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <br/><br/>
 
-### 💡 "Turning Data Into Intelligence, and Ideas Into Innovation."
+**Open to learning, collaboration, and exciting opportunities in AI & ML.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer"/>
+<br/>
+
+### 💡 Turning Data Into Intelligence. Building The Future With AI.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:102A43,100:080B18&height=130&section=footer" width="100%"/>
 
 </div>
